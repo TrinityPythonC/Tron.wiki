@@ -1,4 +1,4 @@
-We use the built in library tkinter in Python to display a window with graphics
+We use the built in library **tkinter** in Python to display a window with graphics
 
 
 `from tkinter import *`
@@ -6,3 +6,5 @@ We use the built in library tkinter in Python to display a window with graphics
 `mainwin = Tk()`
 
 `mainwin.geometry("800x600")`
+
+`mainwin.mainloop()`
