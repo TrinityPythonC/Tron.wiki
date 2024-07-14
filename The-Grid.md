@@ -10,9 +10,10 @@ Now create a grid to store the location of the dots that make up the lines
 
      grid = []  # playfield, 500 by 500`    
      for i in range(500):
-      L=[]   
-      for j in range(500):      
-        L.append(0)    
-      grid.append(L)    
+        L=[]   
+        for j in range(500):      
+           L.append(0)    
+        grid.append(L)    
 
+     mainwin.mainloop()
 
