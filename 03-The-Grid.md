@@ -1,4 +1,4 @@
-Now create a grid to store the location of the dots that make up the lines
+Now create a grid to store the location of the dots that make up the lines. We use this to detect collisions between the lines
 
      from tkinter import *
 
