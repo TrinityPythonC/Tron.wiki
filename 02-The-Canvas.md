@@ -1,6 +1,7 @@
 Now add a canvas to draw on
 
    from tkinter import *
+
    mainwin = Tk()
    mainwin.geometry("800x600")
 
