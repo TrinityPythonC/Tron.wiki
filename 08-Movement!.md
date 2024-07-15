@@ -22,5 +22,9 @@ and the function `timerupdate()` looks like this
        drawdot(x2,y2,"red")
        mainwin.after(100,timerupdate)
 
+and we call `timerupdate()` just before `mainloop()` at the end of our program
+
+    mainwin.after(100,timerupdate)
+    mainwin.mainloop()
 
 
