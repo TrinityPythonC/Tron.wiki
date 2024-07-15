@@ -4,7 +4,7 @@ First bind the keyboard input to a function that we call `mykey()`
 
 `mainwin.bind("<Key>", mykey)`
 
-and then define the function `mkey()`
+and define the function `mkey()`
 
     def mykey(event):
        global dx1, dy1
