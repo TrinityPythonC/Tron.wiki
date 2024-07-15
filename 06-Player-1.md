@@ -8,6 +8,12 @@ Lets create Player 1
     canvas1= Canvas(mainwin,width=800,height=600, bg = "black")
     canvas1.place(x=0,y=0)
 
+    player1alive = True
+    x1 = 50   # player 1 x-location
+    y1 = 50   # player 1 y-location
+    dx1 = 0   # x1 speed
+    dy1 = 1   # y1 speed
+
     grid = []  # playfield, 500 by 500   
     for i in range(500):
         L=[]   
