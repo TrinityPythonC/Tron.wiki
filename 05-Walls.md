@@ -1,6 +1,6 @@
 Now create the boundary with walls
 
-from tkinter import *
+    from tkinter import *
 
     mainwin = Tk()
     mainwin.geometry("800x600")
