@@ -7,7 +7,7 @@ First bind the keyboard input to a function that we call `mykey()`
 and then define the function `mkey()`
 
     def mykey(event):
-       global dx1, dy1, dx2, dy2
+       global dx1, dy1
        if event.char == "w":
          dy1 = -1
          dx1 = 0
