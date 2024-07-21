@@ -11,7 +11,7 @@ and the function `timerupdate()` looks like this
        if player1alive:
          x1 = x1 + dx1
          y1 = y1 + dy1
-       if grid[x1][y1] == 1:
+       if grid[x1][y1] == 1:  # collision with line
           player1alive = False
        drawdot(x1,y1,"blue")
        mainwin.after(100,timerupdate)
