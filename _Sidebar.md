@@ -11,5 +11,7 @@ Follow these steps:
 
 [The Grid](https://github.com/TrinityPythonC/Tron/wiki/03-The-Grid)
 
+[Dots and lines](https://github.com/TrinityPythonC/Tron/wiki/04-Dots-and-Lines)
+
 
 
