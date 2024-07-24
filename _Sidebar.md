@@ -16,3 +16,5 @@ Follow these steps:
 [Walls](https://github.com/TrinityPythonC/Tron/wiki/05-Walls)
 
 [Player 1](https://github.com/TrinityPythonC/Tron/wiki/06-Player-1)
+
+[Keyboard Input](https://github.com/TrinityPythonC/Tron/wiki/07-Keyboard-Input)
