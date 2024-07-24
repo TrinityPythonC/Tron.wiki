@@ -4,6 +4,7 @@
 
 
 Follow these steps:
+
 [tkinter](https://github.com/TrinityPythonC/Tron/wiki/01-tkinter)
 
 [The Canvas](https://github.com/TrinityPythonC/Tron/wiki/02-The-Canvas)
