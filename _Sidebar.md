@@ -13,5 +13,5 @@ Follow these steps:
 
 [Dots and Lines](https://github.com/TrinityPythonC/Tron/wiki/04-Dots-and-Lines)
 
-
+[Walls](https://github.com/TrinityPythonC/Tron/wiki/05-Walls)
 
