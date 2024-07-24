@@ -8,6 +8,7 @@ Follow these steps:
 
 * [The Canvas](https://github.com/TrinityPythonC/Tron/wiki/02-The-Canvas)
 
+* [The Grid](https://github.com/TrinityPythonC/Tron/wiki/03-The-Grid)
 
 
 
