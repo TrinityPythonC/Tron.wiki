@@ -20,3 +20,5 @@ Follow these steps:
 [Keyboard Input](https://github.com/TrinityPythonC/Tron/wiki/07-Keyboard-Input)
 
 [Movement!](https://github.com/TrinityPythonC/Tron/wiki/08-Movement!)
+
+[Player 2](https://github.com/TrinityPythonC/Tron/wiki/09-Player-2)
