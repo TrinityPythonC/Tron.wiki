@@ -1,4 +1,4 @@
-We use the built in library **tkinter** in Python to display a window with graphics
+We use the Python built in library **tkinter** to display a window with graphics
 
     from tkinter import *
 
