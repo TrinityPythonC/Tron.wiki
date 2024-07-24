@@ -2,7 +2,7 @@
 
 ![Tron game](https://github.com/TrinityPythonC/Tron/blob/main/wikifiles/wikiTron.png)
 
-tkinter
+[tkinter](https://github.com/TrinityPythonC/Tron/wiki/01-tkinter)
 
 
 
