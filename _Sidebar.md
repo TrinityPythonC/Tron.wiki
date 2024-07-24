@@ -1,1 +1,1 @@
-** How to make Tron in Python **
+# How to make Tron in Python
