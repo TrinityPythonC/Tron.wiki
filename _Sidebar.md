@@ -3,8 +3,8 @@
 ![Tron game](https://github.com/TrinityPythonC/Tron/blob/main/wikifiles/wikiTron.png)
 
 
-code for
-[tkinter](https://github.com/TrinityPythonC/Tron/wiki/01-tkinter)
+Follow these steps:
+* [tkinter](https://github.com/TrinityPythonC/Tron/wiki/01-tkinter)
 
 
 
