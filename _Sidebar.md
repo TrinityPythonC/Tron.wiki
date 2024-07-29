@@ -22,3 +22,5 @@ Follow these steps:
 [Movement!](https://github.com/TrinityPythonC/Tron/wiki/08-Movement!)
 
 [Player 2](https://github.com/TrinityPythonC/Tron/wiki/09-Player-2)
+
+[Collision Explosions](https://github.com/TrinityPythonC/Tron/wiki/09-Player-2)
