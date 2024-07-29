@@ -1,6 +1,6 @@
 Finally, we add code for Player 2, which is just a copy of the code for Player 1
 
-````
+```
 player2alive = True
 x2 = 80 # player 2 x-location
 y2 = 50 # player 2 y-location
@@ -49,4 +49,4 @@ def timerupdate():
     drawdot(x1,y1,"blue")
     drawdot(x2,y2,"red")
     mainwin.after(100,timerupdate)
-````
+```
