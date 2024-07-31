@@ -6,6 +6,9 @@ First bind the keyboard input to a function that we call `mykey()`
 
 and define the function `mkey()`
 
+https://github.com/TrinityPythonC/Tron/blob/e1179a0ffe1163ed04b88f55f2b79bb61b089b1a/tron.py#L29-L54
+
+
     def mykey(event):
        global dx1, dy1
        if event.char == "w":
