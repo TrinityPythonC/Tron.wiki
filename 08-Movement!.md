@@ -16,9 +16,11 @@ def timerupdate():
           player1alive = False
        drawdot(x1,y1,"blue")
        mainwin.after(100,timerupdate)
+```
 
 and we call `timerupdate()` just before `mainloop()` at the end of our program
 
+```
     mainwin.after(100,timerupdate)
     mainwin.mainloop()
 ```
