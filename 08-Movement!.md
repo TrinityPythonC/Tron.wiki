@@ -21,8 +21,8 @@ def timerupdate():
 and we call `timerupdate()` just before `mainloop()` at the end of our program
 
 ```
-    mainwin.after(100,timerupdate)
-    mainwin.mainloop()
+mainwin.after(100,timerupdate)
+mainwin.mainloop()
 ```
 
 
