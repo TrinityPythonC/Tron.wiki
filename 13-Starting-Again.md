@@ -37,3 +37,10 @@ def startagain():
     cleargrid()
     drawwalls()
 ```
+```
+def cleargrid():
+    global grid
+    for i in range(500):
+      for j in range(500):
+          grid[i][j] = 0
+```
