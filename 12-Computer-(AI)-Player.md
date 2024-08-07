@@ -40,3 +40,30 @@ def goclearAI():
 Here is the function to control the AI. Most of the time it does not change `dxai` and `dyai`, since the robot normally moves in a straight line. 
 If it encounters a wall then the robot changes direction about 99% of the time.
 If it does not encounter a wall then it makes a random turn about 1% of the time.
+
+```
+def controlAI():
+    if grid[xai+dxai][yai+dyai] == 1:
+        if random.randint(1,100) > 1 : # turn to avoid wall
+           goclearAI()
+    elif random.randint(1,100) > 98: # make a random turn
+        goclearAI()
+```
+
+Finally, we update the position of the robot in `timerupdate()`:
+
+```
+def timerupdate():
+    global x1,x2,y1,y2,xai,yai, player1alive, player2alive, AIalive
+    controlAI()
+...
+    if AIalive:
+      xai = xai + dxai
+      yai = yai + dyai
+    if grid[xai][yai] == 1:
+       if AIalive:
+            explosion(xai,yai)
+       AIalive = False
+    if AIalive:  
+       drawdot(xai,yai,AIcolour)
+```
