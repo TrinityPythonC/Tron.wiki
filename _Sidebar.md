@@ -29,4 +29,4 @@ Follow these steps:
 
 [Robot Player (AI)](https://github.com/TrinityPythonC/Tron/wiki/12-Computer-(AI)-Player)
 
-[Starting Again]()
+[Starting Again](https://github.com/TrinityPythonC/Tron/wiki/13-Starting-Again)
