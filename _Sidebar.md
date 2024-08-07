@@ -17,6 +17,8 @@ Follow these steps:
 
 [Player 1](https://github.com/TrinityPythonC/Tron/wiki/06-Player-1)
 
+[Robot Player (AI)]()
+
 [Keyboard Input](https://github.com/TrinityPythonC/Tron/wiki/07-Keyboard-Input)
 
 [Movement!](https://github.com/TrinityPythonC/Tron/wiki/08-Movement!)
