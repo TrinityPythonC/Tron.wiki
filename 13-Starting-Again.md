@@ -44,3 +44,16 @@ def cleargrid():
       for j in range(500):
           grid[i][j] = 0
 ```
+
+
+
+
+```
+def timerupdate():
+...
+    alivecount = sum([player1alive, player2alive, AIalive])
+    if alivecount <= 1:
+        startagain()
+    mainwin.after(100,timerupdate)
+
+```
