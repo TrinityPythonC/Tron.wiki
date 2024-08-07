@@ -28,3 +28,5 @@ Follow these steps:
 [Collision Explosions](https://github.com/TrinityPythonC/Tron/wiki/10-Explosions)
 
 [Printing the Score](https://github.com/TrinityPythonC/Tron/wiki/11-Printing-Text)
+
+[Robot Player (AI)](https://github.com/TrinityPythonC/Tron/wiki/12-Computer-(AI)-Player)
