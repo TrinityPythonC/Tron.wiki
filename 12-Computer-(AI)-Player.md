@@ -1,7 +1,38 @@
+First create variables for the AI player
+
 ```
 AIalive = True
 xai = 100  # AI x-location
 yai = 50   # AI y-location
 dxai = 0   # AI x speed
 dyai = 1   # AI y speed
+```
+
+
+Now create a function to choose the direction for the AI player when it encounters a wall
+
+```
+def goclearAI():
+    global dxai, dyai, AIalive
+    dxai = 0
+    dyai = 0
+    godirections = []
+    if grid[xai+1][yai] == 0:
+        godirections.append("right")
+    if grid[xai-1][yai] == 0:
+        godirections.append("left")
+    if grid[xai][yai+1] == 0:
+        godirections.append("down")
+    if grid[xai][yai-1] == 0:
+        godirections.append("up")
+    if godirections == []:
+       if AIalive:
+            explosion(xai,yai)
+       AIalive = False
+    else:
+      go = random.choice(godirections)
+      if go == "right": dxai = 1
+      elif go == "left": dxai = -1
+      elif go == "up": dyai = -1
+      elif go == "down": dyai = 1
 ```
