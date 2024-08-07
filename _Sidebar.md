@@ -25,4 +25,4 @@ Follow these steps:
 
 [Collision Explosions](https://github.com/TrinityPythonC/Tron/wiki/10-Explosions)
 
-[Printing the Score]()
+[Printing the Score](https://github.com/TrinityPythonC/Tron/wiki/11-Printing-Text)
