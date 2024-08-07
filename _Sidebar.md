@@ -24,3 +24,5 @@ Follow these steps:
 [Player 2](https://github.com/TrinityPythonC/Tron/wiki/09-Player-2)
 
 [Collision Explosions](https://github.com/TrinityPythonC/Tron/wiki/10-Explosions)
+
+[Printing the Score]()
