@@ -46,7 +46,7 @@ def cleargrid():
 ```
 
 
-
+Finally, add the following code to the end of `timerupdate`:
 
 ```
 def timerupdate():
