@@ -36,3 +36,5 @@ def goclearAI():
       elif go == "up": dyai = -1
       elif go == "down": dyai = 1
 ```
+
+Here is the function to control the AI. Most of the time it does not change `dxai' and `dyai', since the robot normally moves in a straight line.
