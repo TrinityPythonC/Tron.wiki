@@ -15,7 +15,13 @@ def explosion(x,y):
         drawdot(x+ex,y+ey, "white")
     canvas1.update()
 
-
+def drawdot(x,y,colour):
+    global grid
+    grid[x][y] = 1
+    if colour == "black":
+        grid[x][y] = 0
+    canvas1.create_line(x*4,y*4,x*4+4,y*4, width =4, fill=colour)
+    
 def timerupdate():
 ...
     if grid[x1][y1] == 1:
